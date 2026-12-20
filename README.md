@@ -1,1 +1,0 @@
-# Homo-Novus-Mobile
